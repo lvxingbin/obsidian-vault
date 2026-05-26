@@ -1,8 +1,7 @@
 [
-  "local-gpt",
-  "ai-providers",
   "obsidian-icon-folder",
   "number-headings-obsidian",
   "table-editor-obsidian",
-  "obsidian-tasks-plugin"
+  "obsidian-tasks-plugin",
+  "obsidian-git"
 ]
