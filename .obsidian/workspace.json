@@ -1,0 +1,231 @@
+{
+  "main": {
+    "id": "9263b31eec5d2ce6",
+    "type": "split",
+    "children": [
+      {
+        "id": "a653a9a442130d7a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "53adbcb794838d53",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "新标签页"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "410ba7201995dcd2",
+    "type": "split",
+    "children": [
+      {
+        "id": "859982373a20b598",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "483b43692bd52ec0",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "c4e54480fb32fc9d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "e41d82f167ff18a1",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "24e3c1f8264a836d",
+    "type": "split",
+    "children": [
+      {
+        "id": "66f91ea59ee3e861",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "852757077fefec85",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "消费者妥协的“隐私计算”与“结构性剥夺”.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "消费者妥协的“隐私计算”与“结构性剥夺” 的反向链接列表"
+            }
+          },
+          {
+            "id": "4ad5a1d769d0fe14",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "欢迎.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "欢迎 的出链列表"
+            }
+          },
+          {
+            "id": "54dab7c8849ba279",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "01e82ddcd98a3ddf",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "c39557eda191c309",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          },
+          {
+            "id": "dac18e3f76b6af65",
+            "type": "leaf",
+            "state": {
+              "type": "advanced-tables-toolbar",
+              "state": {},
+              "icon": "spreadsheet",
+              "title": "Advanced Tables"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false
+    }
+  },
+  "active": "53adbcb794838d53",
+  "lastOpenFiles": [
+    "04 🗄️ Resources (资源知识)/BioScripts/Feature-Quantification-Pattern.md",
+    "2026-05-18.md",
+    "计划性报废 (Planned Obsolescence) 的三种工程学维度.md",
+    "行为数据的数据飞轮理论.md",
+    "消费者妥协的“隐私计算”与“结构性剥夺”.md",
+    "04 🗄️ Resources (资源知识)/BioScripts/Gene-Correlation-Analysis-Pattern.md",
+    "04 🗄️ Resources (资源知识)/BioScripts/ChIP-Pipeline-Pattern.md",
+    "04 🗄️ Resources (资源知识)/BioScripts/Co-expression-Line-Chart-Pattern.md",
+    "04 🗄️ Resources (资源知识)/BioScripts/UpSet-Plot-Pattern.md",
+    "04 🗄️ Resources (资源知识)/BioScripts/RNA-seq-Mapping-Pattern.md",
+    "04 🗄️ Resources (资源知识)/BioScripts/Gene-Interaction-Mapping-Logic.md",
+    "04 🗄️ Resources (资源知识)/BioScripts/ATAC-Genomic-Feature-Extraction.md",
+    "04 🗄️ Resources (资源知识)/BioScripts/Advanced-Bar-Chart-Patterns.md",
+    "04 🗄️ Resources (资源知识)/BioScripts/ATAC-seq-Optimization-Pattern.md",
+    "04 🗄️ Resources (资源知识)/BioScripts/CXL-RNAseq-Pipeline.md",
+    "04 🗄️ Resources (资源知识)/BioScripts/ChIP-seq-Snakemake-Pattern.md",
+    "04 🗄️ Resources (资源知识)/BioScripts/Gene-Structure-Mapping-Pattern.md",
+    "04 🗄️ Resources (资源知识)/BioScripts/Venn-Diagram-Pattern.md",
+    "04 🗄️ Resources (资源知识)/BioScripts/Heatmap-Visualization-Pattern.md",
+    "04 🗄️ Resources (资源知识)/BioScripts/Hi-C-Matrix-Build-Pattern.md",
+    "04 🗄️ Resources (资源知识)/BioScripts/SRA-Download-Protocol.md",
+    "04 🗄️ Resources (资源知识)/BioScripts/ATAC-seq-Pipeline-Pattern.md",
+    "04 🗄️ Resources (资源知识)/BioScripts",
+    "未命名.canvas",
+    "01 📥 Inbox (收件箱)/2026-04-20 视频随手记.md",
+    "04 🗄️ Resources (资源知识)/隐私计算理论.md",
+    "01 📥 Inbox (收件箱)/@说明.md.md",
+    "02 💡 Projects (项目：短期目标)/@说明.md.md",
+    "07 🧠 Zettelkasten",
+    "06 🗃️ Archive",
+    "05 🏛️ MOC Maps/未命名.base",
+    "05 🏛️ MOC Maps",
+    "04 🗄️ Resources (资源知识)",
+    "03 📚 Areas (领域兴趣：长期维护)",
+    "02 💡 Projects (项目：短期目标)",
+    "01 📥 Inbox (收件箱)"
+  ]
+}
